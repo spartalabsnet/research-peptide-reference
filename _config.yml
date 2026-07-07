@@ -1,0 +1,20 @@
+title: Sparta Labs Research Peptide Reference
+description: >-
+  Molecular identity, CAS numbers, PubChem links, structure figures, and
+  certificate-of-analysis references for research-use-only peptides from
+  Sparta Labs. Research use only; not for human consumption.
+url: https://spartalabsnet.github.io
+baseurl: /research-peptide-reference
+theme: minima
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: page
+exclude:
+  - gen.py
+  - props.json
+  - extra.json

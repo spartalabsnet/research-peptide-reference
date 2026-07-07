@@ -1,5 +1,10 @@
+---
+title: "GHK-Cu: Molecular Data, CAS, PubChem & COA"
+description: "GHK-Cu reference data: molecular formula C14H21CuN6O4-, molecular weight 400.90 g/mol, PubChem CID 139035031. Research-use-only, third-party COA. From Sparta Labs."
+---
+
 <p align="center">
-  <a href="https://spartalabs.net"><img src="https://spartalabs.net/brand/logo-horizontal.svg" alt="Sparta Labs" width="360"></a>
+  <a href="https://spartalabs.net"><img src="https://spartalabs.net/brand/logo-horizontal.svg" alt="Sparta Labs" width="340"></a>
 </p>
 
 # GHK-Cu
@@ -8,7 +13,7 @@
 
 GHK-Cu is a research compound characterized in published literature. Sparta Labs supplies it as a research-use-only material with a batch-specific certificate of analysis (HPLC purity, MS identity).
 
-## Reference data
+## Identity and reference data
 
 | Property | Value |
 |---|---|
@@ -16,16 +21,17 @@ GHK-Cu is a research compound characterized in published literature. Sparta Labs
 | Molecular formula | C14H21CuN6O4- |
 | Molecular weight | 400.90 g/mol |
 | PubChem CID | [139035031](https://pubchem.ncbi.nlm.nih.gov/compound/139035031) |
-| Purity | ≥99% by HPLC (see COA) |
+| InChIKey | `LREZPQNYQZAPJC-ACMTZBLWSA-L` |
+| Purity | ≥99% by HPLC (batch-specific COA) |
 
-![GHK-Cu structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/ghk-cu.png)
+![GHK-Cu molecular structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/ghk-cu.png)
 
 ## Sparta Labs
 
-[Buy GHK-Cu Research Peptide from Sparta Labs](https://spartalabs.net/us/products/ghk-cu) — for research use only, not for human consumption. US-based, third-party tested, with a published certificate of analysis (HPLC purity, MS identity).
+[Buy GHK-Cu Research Peptide from Sparta Labs](https://spartalabs.net/us/products/ghk-cu). For research use only, not for human consumption. US-based, third-party tested, with a published certificate of analysis (HPLC purity, MS identity).
 
-- [Certificate of analysis library](https://spartalabs.net/us/lab-results)
-- [Research catalog](https://spartalabs.net/us/store)
+- [GHK-Cu certificate of analysis](https://spartalabs.net/us/lab-results)
+- [Research peptides catalog](https://spartalabs.net/us/store)
 
 ## Research library
 
@@ -37,6 +43,14 @@ Published research-library articles on GHK-Cu at Sparta Labs:
 - [GHK-Cu history](https://spartalabs.net/us/blog/ghk-cu-history)
 - [GHK-Cu sourcing and quality](https://spartalabs.net/us/blog/ghk-cu-sourcing-and-quality)
 
+## More compounds
+
+[← All compounds](../) · [GHRP-2 (Pralmorelin)](../compounds/ghrp-2.html) · [GHRP-6](../compounds/ghrp-6.html) · [Glutathione](../compounds/glutathione.html) · [Hexarelin](../compounds/hexarelin.html)
+
 ---
 
-*Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*
+*Reference use only. Not for human consumption. These statements have not been evaluated by the U.S. Food and Drug Administration. Sparta Labs products are research compounds and are not intended to diagnose, treat, cure, or prevent any disease.*
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ChemicalSubstance", "name": "GHK-Cu", "molecularFormula": "C14H21CuN6O4-", "url": "https://spartalabsnet.github.io/research-peptide-reference/compounds/ghk-cu.html", "identifier": [{"@type": "PropertyValue", "propertyID": "PubChem CID", "value": "139035031"}, {"@type": "PropertyValue", "propertyID": "InChIKey", "value": "LREZPQNYQZAPJC-ACMTZBLWSA-L"}], "sameAs": "https://pubchem.ncbi.nlm.nih.gov/compound/139035031"}
+</script>

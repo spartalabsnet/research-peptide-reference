@@ -1,5 +1,10 @@
+---
+title: "Tesamorelin: Molecular Data, CAS, PubChem & COA"
+description: "Tesamorelin reference data: molecular formula C221H366N72O67S, molecular weight 5136 g/mol, CAS 218949-48-5, PubChem CID 16137828. Research-use-only, third-party COA. From Sparta Labs."
+---
+
 <p align="center">
-  <a href="https://spartalabs.net"><img src="https://spartalabs.net/brand/logo-horizontal.svg" alt="Sparta Labs" width="360"></a>
+  <a href="https://spartalabs.net"><img src="https://spartalabs.net/brand/logo-horizontal.svg" alt="Sparta Labs" width="340"></a>
 </p>
 
 # Tesamorelin
@@ -8,24 +13,26 @@
 
 Tesamorelin is a research compound characterized in published literature. Sparta Labs supplies it as a research-use-only material with a batch-specific certificate of analysis (HPLC purity, MS identity).
 
-## Reference data
+## Identity and reference data
 
 | Property | Value |
 |---|---|
 | Name | Tesamorelin |
+| CAS number | 218949-48-5 |
 | Molecular formula | C221H366N72O67S |
 | Molecular weight | 5136 g/mol |
 | PubChem CID | [16137828](https://pubchem.ncbi.nlm.nih.gov/compound/16137828) |
-| Purity | ≥99% by HPLC (see COA) |
+| InChIKey | `QBEPNUQJQWDYKU-BMGKTWPMSA-N` |
+| Purity | ≥99% by HPLC (batch-specific COA) |
 
-![Tesamorelin structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/tesamorelin.png)
+![Tesamorelin molecular structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/tesamorelin.png)
 
 ## Sparta Labs
 
-[Buy Tesamorelin Research Peptide from Sparta Labs](https://spartalabs.net/us/products/tesamorelin) — for research use only, not for human consumption. US-based, third-party tested, with a published certificate of analysis (HPLC purity, MS identity).
+[Buy Tesamorelin Research Peptide from Sparta Labs](https://spartalabs.net/us/products/tesamorelin). For research use only, not for human consumption. US-based, third-party tested, with a published certificate of analysis (HPLC purity, MS identity).
 
-- [Certificate of analysis library](https://spartalabs.net/us/lab-results)
-- [Research catalog](https://spartalabs.net/us/store)
+- [Tesamorelin certificate of analysis](https://spartalabs.net/us/lab-results)
+- [Research peptides catalog](https://spartalabs.net/us/store)
 
 ## Research library
 
@@ -37,6 +44,14 @@ Published research-library articles on Tesamorelin at Sparta Labs:
 - [Tesamorelin history](https://spartalabs.net/us/blog/tesamorelin-history)
 - [Tesamorelin sourcing and quality](https://spartalabs.net/us/blog/tesamorelin-sourcing-and-quality)
 
+## More compounds
+
+[← All compounds](../) · [Thymosin α1](../compounds/thymosin-alpha-1.html) · [Tirzepatide](../compounds/tirzepatide.html) · [AOD-9604](../compounds/aod9604.html) · [BPC-157](../compounds/bpc-157.html)
+
 ---
 
-*Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*
+*Reference use only. Not for human consumption. These statements have not been evaluated by the U.S. Food and Drug Administration. Sparta Labs products are research compounds and are not intended to diagnose, treat, cure, or prevent any disease.*
+
+<script type="application/ld+json">
+{"@context": "https://schema.org", "@type": "ChemicalSubstance", "name": "Tesamorelin", "molecularFormula": "C221H366N72O67S", "url": "https://spartalabsnet.github.io/research-peptide-reference/compounds/tesamorelin.html", "identifier": [{"@type": "PropertyValue", "propertyID": "CAS", "value": "218949-48-5"}, {"@type": "PropertyValue", "propertyID": "PubChem CID", "value": "16137828"}, {"@type": "PropertyValue", "propertyID": "InChIKey", "value": "QBEPNUQJQWDYKU-BMGKTWPMSA-N"}], "sameAs": "https://pubchem.ncbi.nlm.nih.gov/compound/16137828"}
+</script>
