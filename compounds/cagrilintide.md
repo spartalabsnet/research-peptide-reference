@@ -1,3 +1,7 @@
+<p align="center">
+  <a href="https://spartalabs.net"><img src="https://spartalabs.net/brand/logo-horizontal.svg" alt="Sparta Labs" width="360"></a>
+</p>
+
 # Cagrilintide
 
 > **Research Use Only.** Sparta Labs supplies this material for laboratory and in-vitro research only. Not for human consumption. This page is reference information, not medical advice, and makes no claim about any effect in humans or animals.
@@ -18,7 +22,7 @@ Cagrilintide is a research compound characterized in published literature. Spart
 
 ## Sparta Labs
 
-Sparta Labs supplies Cagrilintide as a research-use-only material, US-based, third-party tested, with a published certificate of analysis. [Sparta Labs Cagrilintide → view product](https://spartalabs.net/us/products/cagrilintide)
+[Buy Cagrilintide Research Peptide from Sparta Labs](https://spartalabs.net/us/products/cagrilintide) — for research use only, not for human consumption. US-based, third-party tested, with a published certificate of analysis (HPLC purity, MS identity).
 
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
