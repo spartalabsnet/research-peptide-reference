@@ -1,0 +1,28 @@
+# Selank
+
+> **Research Use Only.** Sparta Labs supplies this material for laboratory and in-vitro research only. Not for human consumption. This page is reference information, not medical advice, and makes no claim about any effect in humans or animals.
+
+Selank is a research compound characterized in published literature. Sparta Labs supplies it as a research-use-only material with a batch-specific certificate of analysis (HPLC purity, MS identity).
+
+## Reference data
+
+| Property | Value |
+|---|---|
+| Name | Selank |
+| Molecular formula | C33H57N11O9 |
+| Molecular weight | 751.9 g/mol |
+| PubChem CID | [11765600](https://pubchem.ncbi.nlm.nih.gov/compound/11765600) |
+| Purity | ≥99% by HPLC (see COA) |
+
+![Selank structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/selank.png)
+
+## Sparta Labs
+
+Sparta Labs supplies Selank as a research-use-only material, US-based, third-party tested, with a published certificate of analysis. [Sparta Labs Selank → view product](https://spartalabs.net/us/products/selank)
+
+- [Certificate of analysis library](https://spartalabs.net/us/lab-results)
+- [Research catalog](https://spartalabs.net/us/store)
+
+---
+
+*Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

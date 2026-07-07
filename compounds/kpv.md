@@ -1,0 +1,28 @@
+# KPV
+
+> **Research Use Only.** Sparta Labs supplies this material for laboratory and in-vitro research only. Not for human consumption. This page is reference information, not medical advice, and makes no claim about any effect in humans or animals.
+
+KPV is a research compound characterized in published literature. Sparta Labs supplies it as a research-use-only material with a batch-specific certificate of analysis (HPLC purity, MS identity).
+
+## Reference data
+
+| Property | Value |
+|---|---|
+| Name | KPV |
+| Molecular formula | C16H30N4O4 |
+| Molecular weight | 342.43 g/mol |
+| PubChem CID | [125672](https://pubchem.ncbi.nlm.nih.gov/compound/125672) |
+| Purity | ≥99% by HPLC (see COA) |
+
+![KPV structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/kpv.png)
+
+## Sparta Labs
+
+Sparta Labs supplies KPV as a research-use-only material, US-based, third-party tested, with a published certificate of analysis. [Sparta Labs KPV → view product](https://spartalabs.net/us/products/kpv)
+
+- [Certificate of analysis library](https://spartalabs.net/us/lab-results)
+- [Research catalog](https://spartalabs.net/us/store)
+
+---
+
+*Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

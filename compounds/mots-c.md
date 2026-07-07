@@ -1,0 +1,28 @@
+# MOTS-c
+
+> **Research Use Only.** Sparta Labs supplies this material for laboratory and in-vitro research only. Not for human consumption. This page is reference information, not medical advice, and makes no claim about any effect in humans or animals.
+
+MOTS-c is a research compound characterized in published literature. Sparta Labs supplies it as a research-use-only material with a batch-specific certificate of analysis (HPLC purity, MS identity).
+
+## Reference data
+
+| Property | Value |
+|---|---|
+| Name | MOTS-c |
+| Molecular formula | C101H152N28O22S2 |
+| Molecular weight | 2174.6 g/mol |
+| PubChem CID | [146675088](https://pubchem.ncbi.nlm.nih.gov/compound/146675088) |
+| Purity | ≥99% by HPLC (see COA) |
+
+![MOTS-c structure](https://pub-94a8a169c8fd412599155d2f3e344ae3.r2.dev/blog/structures/mots-c.png)
+
+## Sparta Labs
+
+Sparta Labs supplies MOTS-c as a research-use-only material, US-based, third-party tested, with a published certificate of analysis. [Sparta Labs MOTS-c → view product](https://spartalabs.net/us/products/mots-c)
+
+- [Certificate of analysis library](https://spartalabs.net/us/lab-results)
+- [Research catalog](https://spartalabs.net/us/store)
+
+---
+
+*Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*
