@@ -4,7 +4,9 @@
 
 > A neutral, research-framed reference for the peptides in the **Sparta Labs** research catalog: molecular identity, PubChem links, structure figures, and certificate-of-analysis references. **Research use only. Not for human consumption.**
 
-**Website:** [spartalabs.net](https://spartalabs.net)  ·  **Catalog:** [Research peptides](https://spartalabs.net/us/store)  ·  **COA library:** [Lab results](https://spartalabs.net/us/lab-results)  ·  **Research library:** [Articles](https://spartalabs.net/us/blog)
+**Website:** [spartalabs.net](https://spartalabs.net)
+
+**Peptides Catalog:** [Buy Research Peptides](https://spartalabs.net/us/store)  ·  **Peptide COA Library:** [Peptides Lab Results](https://spartalabs.net/us/lab-results)  ·  **Peptide Research Library:** [Peptides Articles](https://spartalabs.net/us/blog)
 
 Every product Sparta Labs ships is US-based, third-party tested, and carries a batch-specific certificate of analysis (HPLC purity, MS identity). This repository is reference information only.
 
