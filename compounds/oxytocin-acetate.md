@@ -23,6 +23,16 @@ Sparta Labs supplies Oxytocin as a research-use-only material, US-based, third-p
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Oxytocin at Sparta Labs:
+
+- [Oxytocin research overview](https://spartalabs.net/us/blog/oxytocin-acetate-research-overview)
+- [Oxytocin mechanism of action](https://spartalabs.net/us/blog/oxytocin-acetate-mechanism-of-action)
+- [Oxytocin published research](https://spartalabs.net/us/blog/oxytocin-acetate-published-research)
+- [Oxytocin history](https://spartalabs.net/us/blog/oxytocin-acetate-history)
+- [Oxytocin sourcing and quality](https://spartalabs.net/us/blog/oxytocin-acetate-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

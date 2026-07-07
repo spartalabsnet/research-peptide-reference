@@ -23,6 +23,16 @@ Sparta Labs supplies GHRP-6 as a research-use-only material, US-based, third-par
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on GHRP-6 at Sparta Labs:
+
+- [GHRP-6 research overview](https://spartalabs.net/us/blog/ghrp-6-research-overview)
+- [GHRP-6 mechanism of action](https://spartalabs.net/us/blog/ghrp-6-mechanism-of-action)
+- [GHRP-6 published research](https://spartalabs.net/us/blog/ghrp-6-published-research)
+- [GHRP-6 history](https://spartalabs.net/us/blog/ghrp-6-history)
+- [GHRP-6 sourcing and quality](https://spartalabs.net/us/blog/ghrp-6-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

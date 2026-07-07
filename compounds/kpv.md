@@ -23,6 +23,16 @@ Sparta Labs supplies KPV as a research-use-only material, US-based, third-party 
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on KPV at Sparta Labs:
+
+- [KPV research overview](https://spartalabs.net/us/blog/kpv-research-overview)
+- [KPV mechanism of action](https://spartalabs.net/us/blog/kpv-mechanism-of-action)
+- [KPV published research](https://spartalabs.net/us/blog/kpv-published-research)
+- [KPV history](https://spartalabs.net/us/blog/kpv-history)
+- [KPV sourcing and quality](https://spartalabs.net/us/blog/kpv-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

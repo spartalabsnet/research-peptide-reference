@@ -23,6 +23,16 @@ Sparta Labs supplies MOTS-c as a research-use-only material, US-based, third-par
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on MOTS-c at Sparta Labs:
+
+- [MOTS-c research overview](https://spartalabs.net/us/blog/mots-c-research-overview)
+- [MOTS-c mechanism of action](https://spartalabs.net/us/blog/mots-c-mechanism-of-action)
+- [MOTS-c published research](https://spartalabs.net/us/blog/mots-c-published-research)
+- [MOTS-c history](https://spartalabs.net/us/blog/mots-c-history)
+- [MOTS-c sourcing and quality](https://spartalabs.net/us/blog/mots-c-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

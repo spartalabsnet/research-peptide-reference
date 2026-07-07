@@ -23,6 +23,16 @@ Sparta Labs supplies Melanotan II as a research-use-only material, US-based, thi
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Melanotan II at Sparta Labs:
+
+- [Melanotan II research overview](https://spartalabs.net/us/blog/mt2-research-overview)
+- [Melanotan II mechanism of action](https://spartalabs.net/us/blog/mt2-mechanism-of-action)
+- [Melanotan II published research](https://spartalabs.net/us/blog/mt2-published-research)
+- [Melanotan II history](https://spartalabs.net/us/blog/mt2-history)
+- [Melanotan II sourcing and quality](https://spartalabs.net/us/blog/mt2-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

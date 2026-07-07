@@ -23,6 +23,16 @@ Sparta Labs supplies Tesamorelin as a research-use-only material, US-based, thir
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Tesamorelin at Sparta Labs:
+
+- [Tesamorelin research overview](https://spartalabs.net/us/blog/tesamorelin-research-overview)
+- [Tesamorelin mechanism of action](https://spartalabs.net/us/blog/tesamorelin-mechanism-of-action)
+- [Tesamorelin published research](https://spartalabs.net/us/blog/tesamorelin-published-research)
+- [Tesamorelin history](https://spartalabs.net/us/blog/tesamorelin-history)
+- [Tesamorelin sourcing and quality](https://spartalabs.net/us/blog/tesamorelin-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

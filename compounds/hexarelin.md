@@ -23,6 +23,16 @@ Sparta Labs supplies Hexarelin as a research-use-only material, US-based, third-
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Hexarelin at Sparta Labs:
+
+- [Hexarelin research overview](https://spartalabs.net/us/blog/hexarelin-research-overview)
+- [Hexarelin mechanism of action](https://spartalabs.net/us/blog/hexarelin-mechanism-of-action)
+- [Hexarelin published research](https://spartalabs.net/us/blog/hexarelin-published-research)
+- [Hexarelin history](https://spartalabs.net/us/blog/hexarelin-history)
+- [Hexarelin sourcing and quality](https://spartalabs.net/us/blog/hexarelin-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

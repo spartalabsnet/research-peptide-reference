@@ -23,6 +23,16 @@ Sparta Labs supplies Epithalon as a research-use-only material, US-based, third-
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Epithalon at Sparta Labs:
+
+- [Epithalon research overview](https://spartalabs.net/us/blog/epithalon-research-overview)
+- [Epithalon mechanism of action](https://spartalabs.net/us/blog/epithalon-mechanism-of-action)
+- [Epithalon published research](https://spartalabs.net/us/blog/epithalon-published-research)
+- [Epithalon history](https://spartalabs.net/us/blog/epithalon-history)
+- [Epithalon sourcing and quality](https://spartalabs.net/us/blog/epithalon-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

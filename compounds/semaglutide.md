@@ -23,6 +23,16 @@ Sparta Labs supplies Semaglutide as a research-use-only material, US-based, thir
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Semaglutide at Sparta Labs:
+
+- [Semaglutide research overview](https://spartalabs.net/us/blog/semaglutide-research-overview)
+- [Semaglutide mechanism of action](https://spartalabs.net/us/blog/semaglutide-mechanism-of-action)
+- [Semaglutide published research](https://spartalabs.net/us/blog/semaglutide-published-research)
+- [Semaglutide history](https://spartalabs.net/us/blog/semaglutide-history)
+- [Semaglutide sourcing and quality](https://spartalabs.net/us/blog/semaglutide-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

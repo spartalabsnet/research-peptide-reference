@@ -23,6 +23,16 @@ Sparta Labs supplies Ipamorelin as a research-use-only material, US-based, third
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Ipamorelin at Sparta Labs:
+
+- [Ipamorelin research overview](https://spartalabs.net/us/blog/ipamorelin-research-overview)
+- [Ipamorelin mechanism of action](https://spartalabs.net/us/blog/ipamorelin-mechanism-of-action)
+- [Ipamorelin published research](https://spartalabs.net/us/blog/ipamorelin-published-research)
+- [Ipamorelin history](https://spartalabs.net/us/blog/ipamorelin-history)
+- [Ipamorelin sourcing and quality](https://spartalabs.net/us/blog/ipamorelin-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

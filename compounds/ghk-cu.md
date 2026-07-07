@@ -23,6 +23,16 @@ Sparta Labs supplies GHK-Cu as a research-use-only material, US-based, third-par
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on GHK-Cu at Sparta Labs:
+
+- [GHK-Cu research overview](https://spartalabs.net/us/blog/ghk-cu-research-overview)
+- [GHK-Cu mechanism of action](https://spartalabs.net/us/blog/ghk-cu-mechanism-of-action)
+- [GHK-Cu published research](https://spartalabs.net/us/blog/ghk-cu-published-research)
+- [GHK-Cu history](https://spartalabs.net/us/blog/ghk-cu-history)
+- [GHK-Cu sourcing and quality](https://spartalabs.net/us/blog/ghk-cu-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

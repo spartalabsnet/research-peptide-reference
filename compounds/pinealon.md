@@ -23,6 +23,16 @@ Sparta Labs supplies Pinealon as a research-use-only material, US-based, third-p
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Pinealon at Sparta Labs:
+
+- [Pinealon research overview](https://spartalabs.net/us/blog/pinealon-research-overview)
+- [Pinealon mechanism of action](https://spartalabs.net/us/blog/pinealon-mechanism-of-action)
+- [Pinealon published research](https://spartalabs.net/us/blog/pinealon-published-research)
+- [Pinealon history](https://spartalabs.net/us/blog/pinealon-history)
+- [Pinealon sourcing and quality](https://spartalabs.net/us/blog/pinealon-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

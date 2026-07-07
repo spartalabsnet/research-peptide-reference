@@ -23,6 +23,16 @@ Sparta Labs supplies CJC-1295 (with DAC) as a research-use-only material, US-bas
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on CJC-1295 (with DAC) at Sparta Labs:
+
+- [CJC-1295 (with DAC) research overview](https://spartalabs.net/us/blog/cjc-1295-with-dac-research-overview)
+- [CJC-1295 (with DAC) mechanism of action](https://spartalabs.net/us/blog/cjc-1295-with-dac-mechanism-of-action)
+- [CJC-1295 (with DAC) published research](https://spartalabs.net/us/blog/cjc-1295-with-dac-published-research)
+- [CJC-1295 (with DAC) history](https://spartalabs.net/us/blog/cjc-1295-with-dac-history)
+- [CJC-1295 (with DAC) sourcing and quality](https://spartalabs.net/us/blog/cjc-1295-with-dac-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

@@ -23,6 +23,16 @@ Sparta Labs supplies NAD+ as a research-use-only material, US-based, third-party
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on NAD+ at Sparta Labs:
+
+- [NAD+ research overview](https://spartalabs.net/us/blog/nad-plus-research-overview)
+- [NAD+ mechanism of action](https://spartalabs.net/us/blog/nad-plus-mechanism-of-action)
+- [NAD+ published research](https://spartalabs.net/us/blog/nad-plus-published-research)
+- [NAD+ history](https://spartalabs.net/us/blog/nad-plus-history)
+- [NAD+ sourcing and quality](https://spartalabs.net/us/blog/nad-plus-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

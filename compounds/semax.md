@@ -23,6 +23,16 @@ Sparta Labs supplies Semax as a research-use-only material, US-based, third-part
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Semax at Sparta Labs:
+
+- [Semax research overview](https://spartalabs.net/us/blog/semax-research-overview)
+- [Semax mechanism of action](https://spartalabs.net/us/blog/semax-mechanism-of-action)
+- [Semax published research](https://spartalabs.net/us/blog/semax-published-research)
+- [Semax history](https://spartalabs.net/us/blog/semax-history)
+- [Semax sourcing and quality](https://spartalabs.net/us/blog/semax-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

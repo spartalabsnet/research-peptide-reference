@@ -23,6 +23,16 @@ Sparta Labs supplies Glutathione as a research-use-only material, US-based, thir
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Glutathione at Sparta Labs:
+
+- [Glutathione research overview](https://spartalabs.net/us/blog/glutathione-research-overview)
+- [Glutathione mechanism of action](https://spartalabs.net/us/blog/glutathione-mechanism-of-action)
+- [Glutathione published research](https://spartalabs.net/us/blog/glutathione-published-research)
+- [Glutathione history](https://spartalabs.net/us/blog/glutathione-history)
+- [Glutathione sourcing and quality](https://spartalabs.net/us/blog/glutathione-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

@@ -23,6 +23,16 @@ Sparta Labs supplies GHRP-2 (Pralmorelin) as a research-use-only material, US-ba
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on GHRP-2 (Pralmorelin) at Sparta Labs:
+
+- [GHRP-2 (Pralmorelin) research overview](https://spartalabs.net/us/blog/ghrp-2-research-overview)
+- [GHRP-2 (Pralmorelin) mechanism of action](https://spartalabs.net/us/blog/ghrp-2-mechanism-of-action)
+- [GHRP-2 (Pralmorelin) published research](https://spartalabs.net/us/blog/ghrp-2-published-research)
+- [GHRP-2 (Pralmorelin) history](https://spartalabs.net/us/blog/ghrp-2-history)
+- [GHRP-2 (Pralmorelin) sourcing and quality](https://spartalabs.net/us/blog/ghrp-2-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

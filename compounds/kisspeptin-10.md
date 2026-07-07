@@ -23,6 +23,16 @@ Sparta Labs supplies Kisspeptin-10 as a research-use-only material, US-based, th
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Kisspeptin-10 at Sparta Labs:
+
+- [Kisspeptin-10 research overview](https://spartalabs.net/us/blog/kisspeptin-10-research-overview)
+- [Kisspeptin-10 mechanism of action](https://spartalabs.net/us/blog/kisspeptin-10-mechanism-of-action)
+- [Kisspeptin-10 published research](https://spartalabs.net/us/blog/kisspeptin-10-published-research)
+- [Kisspeptin-10 history](https://spartalabs.net/us/blog/kisspeptin-10-history)
+- [Kisspeptin-10 sourcing and quality](https://spartalabs.net/us/blog/kisspeptin-10-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

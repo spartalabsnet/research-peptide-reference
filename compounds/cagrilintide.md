@@ -23,6 +23,16 @@ Sparta Labs supplies Cagrilintide as a research-use-only material, US-based, thi
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Cagrilintide at Sparta Labs:
+
+- [Cagrilintide research overview](https://spartalabs.net/us/blog/cagrilintide-research-overview)
+- [Cagrilintide mechanism of action](https://spartalabs.net/us/blog/cagrilintide-mechanism-of-action)
+- [Cagrilintide published research](https://spartalabs.net/us/blog/cagrilintide-published-research)
+- [Cagrilintide history](https://spartalabs.net/us/blog/cagrilintide-history)
+- [Cagrilintide sourcing and quality](https://spartalabs.net/us/blog/cagrilintide-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

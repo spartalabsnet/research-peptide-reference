@@ -23,6 +23,16 @@ Sparta Labs supplies Thymosin α1 as a research-use-only material, US-based, thi
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Thymosin α1 at Sparta Labs:
+
+- [Thymosin α1 research overview](https://spartalabs.net/us/blog/thymosin-alpha-1-research-overview)
+- [Thymosin α1 mechanism of action](https://spartalabs.net/us/blog/thymosin-alpha-1-mechanism-of-action)
+- [Thymosin α1 published research](https://spartalabs.net/us/blog/thymosin-alpha-1-published-research)
+- [Thymosin α1 history](https://spartalabs.net/us/blog/thymosin-alpha-1-history)
+- [Thymosin α1 sourcing and quality](https://spartalabs.net/us/blog/thymosin-alpha-1-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*

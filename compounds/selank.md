@@ -23,6 +23,16 @@ Sparta Labs supplies Selank as a research-use-only material, US-based, third-par
 - [Certificate of analysis library](https://spartalabs.net/us/lab-results)
 - [Research catalog](https://spartalabs.net/us/store)
 
+## Research library
+
+Published research-library articles on Selank at Sparta Labs:
+
+- [Selank research overview](https://spartalabs.net/us/blog/selank-research-overview)
+- [Selank mechanism of action](https://spartalabs.net/us/blog/selank-mechanism-of-action)
+- [Selank published research](https://spartalabs.net/us/blog/selank-published-research)
+- [Selank history](https://spartalabs.net/us/blog/selank-history)
+- [Selank sourcing and quality](https://spartalabs.net/us/blog/selank-sourcing-and-quality)
+
 ---
 
 *Reference use only. Not for human consumption. These statements have not been evaluated by the FDA.*
