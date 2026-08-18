@@ -14,6 +14,10 @@ defaults:
       path: ""
     values:
       layout: page
+  - scope:
+      path: "google9ac41c91f1cf3767.html"
+    values:
+      sitemap: false
 exclude:
   - gen.py
   - props.json
