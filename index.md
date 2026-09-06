@@ -25,6 +25,7 @@ Every product Sparta Labs ships is US-based, third-party tested, and carries a b
 | [BPC-157](compounds/bpc-157.html) | 137525-51-0 | C62H98N16O22 | 1419.5 | [9941957](https://pubchem.ncbi.nlm.nih.gov/compound/9941957) | [Buy BPC-157](https://spartalabs.net/us/products/bpc-157) |
 | [Cagrilintide](compounds/cagrilintide.html) | 1415456-99-3 | C194H312N54O59S2 | 4409 | [171397054](https://pubchem.ncbi.nlm.nih.gov/compound/171397054) | [Buy Cagrilintide](https://spartalabs.net/us/products/cagrilintide) |
 | [CJC-1295 (with DAC)](compounds/cjc-1295-with-dac.html) | 446262-90-4 | C165H269N47O46 | 3647.2 | [91971820](https://pubchem.ncbi.nlm.nih.gov/compound/91971820) | [Buy CJC-1295 (with DAC)](https://spartalabs.net/us/products/cjc-1295-with-dac) |
+| [DSIP](compounds/dsip.html) | 62568-57-4 | C35H48N10O15 | 848.8 | [68816](https://pubchem.ncbi.nlm.nih.gov/compound/68816) | [Buy DSIP](https://spartalabs.net/us/products/dsip) |
 | [Epithalon](compounds/epithalon.html) | 307297-39-8 | C14H22N4O9 | 390.35 | [219042](https://pubchem.ncbi.nlm.nih.gov/compound/219042) | [Buy Epithalon](https://spartalabs.net/us/products/epithalon) |
 | [GHK-Cu](compounds/ghk-cu.html) | n/a | C14H21CuN6O4- | 400.90 | [139035031](https://pubchem.ncbi.nlm.nih.gov/compound/139035031) | [Buy GHK-Cu](https://spartalabs.net/us/products/ghk-cu) |
 | [GHRP-2 (Pralmorelin)](compounds/ghrp-2.html) | 158861-67-7 | C45H55N9O6 | 818.0 | [6918245](https://pubchem.ncbi.nlm.nih.gov/compound/6918245) | [Buy GHRP-2 (Pralmorelin)](https://spartalabs.net/us/products/ghrp-2) |
@@ -44,11 +45,26 @@ Every product Sparta Labs ships is US-based, third-party tested, and carries a b
 | [Selank](compounds/selank.html) | 129954-34-3 | C33H57N11O9 | 751.9 | [11765600](https://pubchem.ncbi.nlm.nih.gov/compound/11765600) | [Buy Selank](https://spartalabs.net/us/products/selank) |
 | [Semaglutide](compounds/semaglutide.html) | 910463-68-2 | C187H291N45O59 | 4114 | [56843331](https://pubchem.ncbi.nlm.nih.gov/compound/56843331) | [Buy Semaglutide](https://spartalabs.net/us/products/semaglutide) |
 | [Semax](compounds/semax.html) | 80714-61-0 | C37H51N9O10S | 813.9 | [9811102](https://pubchem.ncbi.nlm.nih.gov/compound/9811102) | [Buy Semax](https://spartalabs.net/us/products/semax) |
+| [Sermorelin](compounds/sermorelin.html) | 86168-78-7 | C149H246N44O42S | 3357.9 | [16132413](https://pubchem.ncbi.nlm.nih.gov/compound/16132413) | [Buy Sermorelin](https://spartalabs.net/us/products/sermorelin) |
 | [SS-31 (Elamipretide)](compounds/ss-31.html) | 736992-21-5 | C32H49N9O5 | 639.8 | [11764719](https://pubchem.ncbi.nlm.nih.gov/compound/11764719) | [Buy SS-31 (Elamipretide)](https://spartalabs.net/us/products/ss-31) |
 | [TB-500](compounds/tb-500.html) | 885340-08-9 | C38H68N10O14 | 889.0 | [62707662](https://pubchem.ncbi.nlm.nih.gov/compound/62707662) | [Buy TB-500](https://spartalabs.net/us/products/tb-500) |
 | [Tesamorelin](compounds/tesamorelin.html) | 218949-48-5 | C221H366N72O67S | 5136 | [16137828](https://pubchem.ncbi.nlm.nih.gov/compound/16137828) | [Buy Tesamorelin](https://spartalabs.net/us/products/tesamorelin) |
 | [Thymosin α1](compounds/thymosin-alpha-1.html) | 62304-98-7 | C129H215N33O55 | 3108.3 | [16130571](https://pubchem.ncbi.nlm.nih.gov/compound/16130571) | [Buy Thymosin α1](https://spartalabs.net/us/products/thymosin-alpha-1) |
 | [Tirzepatide](compounds/tirzepatide.html) | 2023788-19-2 | C225H348N48O68 | 4813 | [166567236](https://pubchem.ncbi.nlm.nih.gov/compound/166567236) | [Buy Tirzepatide](https://spartalabs.net/us/products/tirzepatide) |
+
+## Additional compounds and blends
+
+Research analogs and multi-peptide blends supplied by Sparta Labs. Molecular identity for single-peptide components is listed in the table above.
+
+| Compound | Classification | Type | Product |
+|---|---|---|---|
+| [Retatrutide](compounds/retatrutide.html) | GIP / GLP-1 / glucagon receptor triple agonist | Synthetic peptide (39 amino acids) | [View Retatrutide](https://spartalabs.net/us/products/glp-3-rt) |
+| [CJC-1295 (without DAC)](compounds/cjc-1295-without-dac.html) | Growth-hormone-releasing hormone (GHRH) analog, Modified GRF (1-29) | Synthetic peptide (29 amino acids) | [Buy CJC-1295 (without DAC)](https://spartalabs.net/us/products/cjc-1295-without-dac) |
+| [IGF-1 LR3](compounds/igf-1-lr3.html) | Recombinant insulin-like growth factor-1 analog (Long Arg3) | Protein (83 amino acids) | [Buy IGF-1 LR3](https://spartalabs.net/us/products/igf-1-lr3) |
+| [NA-Selank Amidate](compounds/na-selank-amidate.html) | N-acetylated, C-amidated analog of the peptide Selank | Synthetic peptide (7 amino acids, modified termini) | [Buy NA-Selank Amidate](https://spartalabs.net/us/products/na-selank-amidate) |
+| [NA-Semax Amidate](compounds/na-semax-amidate.html) | N-acetylated, C-amidated analog of the peptide Semax | Synthetic peptide (7 amino acids, modified termini) | [Buy NA-Semax Amidate](https://spartalabs.net/us/products/na-semax-amidate) |
+| [KLOW Blend](compounds/klow-blend.html) | GHK-Cu + TB-500 + BPC-157 + KPV | Blend of four synthetic peptides | [View KLOW Blend](https://spartalabs.net/us/products/klow-blend) |
+| [BPC-157 / TB-500 Blend](compounds/bpc-157-tb-500-blend.html) | BPC-157 + TB-500 | Blend of two synthetic peptides | [View BPC-157 / TB-500 Blend](https://spartalabs.net/us/products/bpc-157-tb-500-blend-10-10) |
 
 ## About Sparta Labs
 
